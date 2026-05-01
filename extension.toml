@@ -1,0 +1,7 @@
+id = "zed-one-dark-atom"
+name = "One Dark Atom"
+version = "0.0.1"
+schema_version = 1
+authors = ["wdiasjunior"]
+description = "A port of Atom One Dark"
+repository = "https://github.com/wdiasjunior/zed-one-dark-atom"
